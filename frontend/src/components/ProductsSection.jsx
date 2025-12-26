@@ -80,7 +80,20 @@ const ProductCard = ({ product }) => {
   );
 };
 
-const ProductsSection = ({ title, subtitle, products, id }) => {
+const ProductsSection = ({ title, subtitle, products, id, loading }) => {
+  if (loading) {
+    return (
+      <section id={id} className="py-12 sm:py-16 md:py-20" style={{ backgroundColor: 'var(--bg-card)' }}>
+        <div className="container-main">
+          <div className="text-center py-12">
+            <div className="w-8 h-8 border-4 border-t-transparent rounded-full animate-spin mx-auto" style={{ borderColor: 'var(--brand-dark)', borderTopColor: 'transparent' }}></div>
+            <p className="mt-4" style={{ color: 'var(--text-light)' }}>Carregando produtos...</p>
+          </div>
+        </div>
+      </section>
+    );
+  }
+
   return (
     <section id={id} className="py-12 sm:py-16 md:py-20" style={{ backgroundColor: 'var(--bg-card)' }}>
       <div className="container-main">
