@@ -12,7 +12,7 @@ const ProductCard = ({ product }) => {
 
   return (
     <div 
-      className="group rounded-3xl overflow-hidden transition-all duration-300 hover-lift"
+      className="group rounded-2xl sm:rounded-3xl overflow-hidden transition-all duration-300 hover-lift"
       style={{ 
         backgroundColor: 'var(--bg-card)',
         boxShadow: '0 2px 8px rgba(0, 69, 52, 0.08)'
@@ -28,7 +28,7 @@ const ProductCard = ({ product }) => {
         
         {product.badge && (
           <Badge 
-            className="absolute top-3 left-3 px-3 py-1 font-semibold text-xs rounded-full"
+            className="absolute top-2 left-2 sm:top-3 sm:left-3 px-2 py-0.5 sm:px-3 sm:py-1 font-semibold text-xs rounded-full"
             style={{ 
               backgroundColor: product.badge.includes('OFF') ? '#EF4444' : 'var(--brand-primary)',
               color: product.badge.includes('OFF') ? 'white' : 'var(--brand-dark)'
@@ -40,25 +40,25 @@ const ProductCard = ({ product }) => {
       </div>
 
       {/* Content */}
-      <div className="p-4">
+      <div className="p-3 sm:p-4">
         <p className="text-xs font-medium uppercase tracking-wide" style={{ color: 'var(--text-light)' }}>
           {product.brand}
         </p>
-        <h3 className="font-semibold mt-1 line-clamp-2" style={{ color: 'var(--text-primary)' }}>
+        <h3 className="font-semibold mt-1 text-sm sm:text-base line-clamp-2" style={{ color: 'var(--text-primary)' }}>
           {product.name}
         </h3>
-        <p className="text-sm mt-1" style={{ color: 'var(--text-light)' }}>
+        <p className="text-xs sm:text-sm mt-1" style={{ color: 'var(--text-light)' }}>
           {product.weight}
         </p>
 
         {/* Price */}
-        <div className="mt-3">
+        <div className="mt-2 sm:mt-3">
           {product.originalPrice && (
-            <p className="text-sm line-through" style={{ color: 'var(--text-light)' }}>
+            <p className="text-xs sm:text-sm line-through" style={{ color: 'var(--text-light)' }}>
               R$ {product.originalPrice.toFixed(2)}
             </p>
           )}
-          <p className="text-xl font-bold" style={{ color: 'var(--brand-dark)' }}>
+          <p className="text-lg sm:text-xl font-bold" style={{ color: 'var(--brand-dark)' }}>
             R$ {product.price.toFixed(2)}
           </p>
         </div>
@@ -66,14 +66,14 @@ const ProductCard = ({ product }) => {
         {/* CTA Button */}
         <Button
           onClick={handleBuyClick}
-          className="w-full mt-4 flex items-center justify-center gap-2 rounded-full py-3 font-semibold transition-all hover:scale-105"
+          className="w-full mt-3 sm:mt-4 flex items-center justify-center gap-1.5 sm:gap-2 rounded-full py-2.5 sm:py-3 font-semibold text-xs sm:text-sm transition-all hover:scale-105"
           style={{ 
             backgroundColor: 'var(--brand-primary)', 
             color: 'var(--brand-dark)'
           }}
         >
-          <MessageCircle className="w-4 h-4" />
-          <span>Comprar pelo WhatsApp</span>
+          <MessageCircle className="w-3.5 h-3.5 sm:w-4 sm:h-4 flex-shrink-0" />
+          <span className="truncate">Comprar</span>
         </Button>
       </div>
     </div>
@@ -82,9 +82,9 @@ const ProductCard = ({ product }) => {
 
 const ProductsSection = ({ title, subtitle, products, id }) => {
   return (
-    <section id={id} className="py-16 md:py-20" style={{ backgroundColor: 'var(--bg-card)' }}>
+    <section id={id} className="py-12 sm:py-16 md:py-20" style={{ backgroundColor: 'var(--bg-card)' }}>
       <div className="container-main">
-        <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
+        <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8 sm:mb-10">
           <div>
             <h2 className="display-medium">{title}</h2>
             {subtitle && (
@@ -93,7 +93,7 @@ const ProductsSection = ({ title, subtitle, products, id }) => {
           </div>
           <Button
             variant="outline"
-            className="flex items-center gap-2 rounded-full px-6 py-2.5 font-semibold self-start md:self-auto"
+            className="flex items-center gap-2 rounded-full px-4 sm:px-6 py-2 sm:py-2.5 font-semibold self-start text-sm"
             style={{ 
               borderColor: 'var(--brand-dark)',
               color: 'var(--brand-dark)',
@@ -106,7 +106,7 @@ const ProductsSection = ({ title, subtitle, products, id }) => {
           </Button>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-4 gap-4 md:gap-6">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6">
           {products.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}

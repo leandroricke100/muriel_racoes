@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Search, Menu, X, Dog, Cat, Fish, Bird, Rabbit, Pill, MessageCircle } from 'lucide-react';
 import { Button } from './ui/button';
 import { Input } from './ui/input';
-import { categories, getWhatsAppLink, trustBadges } from '../data/mock';
+import { categories, getWhatsAppLink, trustBadges, storeInfo } from '../data/mock';
 import * as LucideIcons from 'lucide-react';
 
 const iconMap = {
@@ -37,12 +37,11 @@ const Header = () => {
           <div className="flex items-center justify-between gap-4">
             {/* Logo */}
             <a href="/" className="flex items-center gap-2 flex-shrink-0">
-              <div 
-                className="w-10 h-10 rounded-full flex items-center justify-center"
-                style={{ backgroundColor: 'var(--brand-primary)' }}
-              >
-                <Dog className="w-6 h-6" style={{ color: 'var(--brand-dark)' }} />
-              </div>
+              <img 
+                src={storeInfo.logo} 
+                alt="Muriel Rações"
+                className="w-10 h-10 rounded-full object-cover"
+              />
               <span className="text-white font-bold text-lg hidden sm:block">Muriel Rações</span>
             </a>
 
@@ -64,14 +63,14 @@ const Header = () => {
             {/* CTA Button - Desktop */}
             <Button
               onClick={() => window.open(getWhatsAppLink(), '_blank')}
-              className="hidden md:flex items-center gap-2 rounded-full px-6 py-2.5 font-semibold transition-all hover:scale-105"
+              className="hidden md:flex items-center gap-2 rounded-full px-5 py-2.5 font-semibold transition-all hover:scale-105 text-sm"
               style={{ 
                 backgroundColor: 'var(--brand-primary)', 
                 color: 'var(--brand-dark)'
               }}
             >
-              <MessageCircle className="w-5 h-5" />
-              <span>Comprar pelo WhatsApp</span>
+              <MessageCircle className="w-4 h-4" />
+              <span>WhatsApp</span>
             </Button>
 
             {/* Mobile Menu Button */}
@@ -112,7 +111,6 @@ const Header = () => {
                   className="flex items-center gap-2 px-4 py-2 rounded-full font-medium transition-all hover:scale-105"
                   style={{ 
                     color: 'var(--text-primary)',
-                    ':hover': { backgroundColor: 'var(--brand-primary)' }
                   }}
                   onMouseEnter={(e) => {
                     e.currentTarget.style.backgroundColor = 'var(--brand-primary)';
@@ -125,7 +123,8 @@ const Header = () => {
                   <span>{category.name}</span>
                 </button>
               );
-            })}          </div>
+            })}
+          </div>
         </div>
       </nav>
 
@@ -164,21 +163,21 @@ const Header = () => {
                     style={{ backgroundColor: 'var(--bg-subtle)' }}
                   >
                     {Icon && <Icon className="w-8 h-8" style={{ color: 'var(--brand-dark)' }} />}
-                    <span className="font-medium" style={{ color: 'var(--text-primary)' }}>{category.name}</span>
+                    <span className="font-medium text-sm" style={{ color: 'var(--text-primary)' }}>{category.name}</span>
                   </button>
                 );
               })}
             </div>
             <Button
               onClick={() => window.open(getWhatsAppLink(), '_blank')}
-              className="w-full mt-4 flex items-center justify-center gap-2 rounded-full py-4 font-semibold text-lg"
+              className="w-full mt-4 flex items-center justify-center gap-2 rounded-full py-3 font-semibold"
               style={{ 
                 backgroundColor: 'var(--brand-primary)', 
                 color: 'var(--brand-dark)'
               }}
             >
-              <MessageCircle className="w-6 h-6" />
-              <span>Comprar pelo WhatsApp</span>
+              <MessageCircle className="w-5 h-5" />
+              <span>WhatsApp</span>
             </Button>
           </div>
         </div>
