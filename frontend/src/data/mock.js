@@ -160,7 +160,7 @@ export const weeklyOffers = [
     weight: "20kg",
     price: 139.90,
     originalPrice: 169.90,
-    image: "https://images.pexels.com/photos/5731874/pexels-photo-5731874.jpeg?auto=compress&cs=tinysrgb&w=400",
+    image: "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=400&q=80",
     category: "cachorro",
     badge: "17% OFF"
   },
@@ -171,7 +171,7 @@ export const weeklyOffers = [
     weight: "3kg",
     price: 49.90,
     originalPrice: 62.00,
-    image: "https://images.pexels.com/photos/6568940/pexels-photo-6568940.jpeg?auto=compress&cs=tinysrgb&w=400",
+    image: "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=400&q=80",
     category: "gato",
     badge: "20% OFF"
   },
@@ -182,7 +182,7 @@ export const weeklyOffers = [
     weight: "1 pipeta",
     price: 89.90,
     originalPrice: 109.90,
-    image: "https://images.pexels.com/photos/5726794/pexels-photo-5726794.jpeg?auto=compress&cs=tinysrgb&w=400",
+    image: "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=400&q=80",
     category: "farmacia",
     badge: "18% OFF"
   },
@@ -193,7 +193,7 @@ export const weeklyOffers = [
     weight: "Até 8kg",
     price: 179.90,
     originalPrice: 219.90,
-    image: "https://images.pexels.com/photos/5731867/pexels-photo-5731867.jpeg?auto=compress&cs=tinysrgb&w=400",
+    image: "https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=400&q=80",
     category: "farmacia",
     badge: "18% OFF"
   }
