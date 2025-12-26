@@ -91,7 +91,7 @@ export const featuredProducts = [
     weight: "15kg",
     price: 189.90,
     originalPrice: 219.90,
-    image: "https://images.pexels.com/photos/5731874/pexels-photo-5731874.jpeg?auto=compress&cs=tinysrgb&w=400",
+    image: "https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?auto=format&fit=crop&w=400&q=80",
     category: "cachorro",
     badge: "Mais Vendido"
   },
@@ -102,7 +102,7 @@ export const featuredProducts = [
     weight: "7.5kg",
     price: 249.90,
     originalPrice: null,
-    image: "https://images.pexels.com/photos/6568940/pexels-photo-6568940.jpeg?auto=compress&cs=tinysrgb&w=400",
+    image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=400&q=80",
     category: "gato",
     badge: "Premium"
   },
@@ -113,7 +113,7 @@ export const featuredProducts = [
     weight: "10kg",
     price: 149.90,
     originalPrice: 179.90,
-    image: "https://images.pexels.com/photos/5731867/pexels-photo-5731867.jpeg?auto=compress&cs=tinysrgb&w=400",
+    image: "https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=400&q=80",
     category: "cachorro",
     badge: "Oferta"
   },
@@ -124,7 +124,7 @@ export const featuredProducts = [
     weight: "85g (12un)",
     price: 35.90,
     originalPrice: 42.00,
-    image: "https://images.pexels.com/photos/7474215/pexels-photo-7474215.jpeg?auto=compress&cs=tinysrgb&w=400",
+    image: "https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?auto=format&fit=crop&w=400&q=80",
     category: "gato",
     badge: "Oferta"
   },
@@ -135,7 +135,7 @@ export const featuredProducts = [
     weight: "100g",
     price: 29.90,
     originalPrice: null,
-    image: "https://images.pexels.com/photos/2446439/pexels-photo-2446439.jpeg?auto=compress&cs=tinysrgb&w=400",
+    image: "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=400&q=80",
     category: "peixe",
     badge: null
   },
@@ -146,7 +146,7 @@ export const featuredProducts = [
     weight: "500g",
     price: 18.90,
     originalPrice: null,
-    image: "https://images.pexels.com/photos/1661179/pexels-photo-1661179.jpeg?auto=compress&cs=tinysrgb&w=400",
+    image: "https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=400&q=80",
     category: "passaro",
     badge: null
   }
