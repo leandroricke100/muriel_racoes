@@ -273,6 +273,7 @@ export const educationalContent = [
 
 export const storeInfo = {
   name: "Muriel Rações",
+  logo: "https://customer-assets.emergentagent.com/job_murielracoes/artifacts/py5a89id_101038971_1184774685193543_409340259101310976_n.jpg",
   address: "Av. Principal, 1234 - Centro",
   city: "Cidade - Estado",
   phone: "(11) 99999-9999",
