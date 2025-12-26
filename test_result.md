@@ -101,3 +101,64 @@
 #====================================================================================================
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
+
+user_problem_statement: "Testar o backend da loja Muriel Rações que foi implementado. O backend roda em http://localhost:8001."
+
+backend:
+  - task: "API Welcome Endpoint"
+    implemented: true
+    working: true
+    file: "backend/server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "GET /api/ endpoint tested successfully. Returns correct welcome message: {'message': 'Muriel Rações API'}"
+
+  - task: "Admin Login Authentication"
+    implemented: true
+    working: true
+    file: "backend/server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "POST /api/admin/login tested successfully. Correct credentials (admin/muriel2024) return success=true and token. Wrong credentials correctly return 401 Unauthorized."
+
+  - task: "Products CRUD Operations"
+    implemented: true
+    working: true
+    file: "backend/server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "All product CRUD operations tested successfully: GET /api/products (empty list), POST /api/products (create), GET /api/products (verify creation), PUT /api/products/{id} (update price), DELETE /api/products/{id} (delete), GET /api/products (verify deletion). All endpoints working correctly with proper data persistence."
+
+frontend:
+  # No frontend testing requested
+
+metadata:
+  created_by: "testing_agent"
+  version: "1.0"
+  test_sequence: 1
+  run_ui: false
+
+test_plan:
+  current_focus:
+    - "API Welcome Endpoint"
+    - "Admin Login Authentication"
+    - "Products CRUD Operations"
+  stuck_tasks: []
+  test_all: true
+  test_priority: "high_first"
+
+agent_communication:
+    - agent: "testing"
+      message: "Completed comprehensive backend API testing for Muriel Rações. All 9 test scenarios passed successfully (100% success rate). Created backend_test.py for automated testing. All endpoints working correctly: welcome message, admin authentication with proper error handling, and full CRUD operations for products with data persistence verification. Backend logs show no errors. Ready for production use."
