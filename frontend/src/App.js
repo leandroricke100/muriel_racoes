@@ -1,21 +1,22 @@
 import React from "react";
 import "./App.css";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Header from "./components/Header";
 import HeroSection from "./components/HeroSection";
 import CategoriesSection from "./components/CategoriesSection";
-import NeedsSection from "./components/NeedsSection";
 import ProductsSection from "./components/ProductsSection";
 import PharmacySection from "./components/PharmacySection";
 import BenefitsSection from "./components/BenefitsSection";
 import TestimonialsSection from "./components/TestimonialsSection";
-import EducationalSection from "./components/EducationalSection";
 import CTASection from "./components/CTASection";
 import Footer from "./components/Footer";
+import AdminLogin from "./components/admin/AdminLogin";
+import AdminDashboard from "./components/admin/AdminDashboard";
 import { featuredProducts, weeklyOffers } from "./data/mock";
 
-function App() {
+const HomePage = () => {
   return (
-    <div className="App">
+    <>
       <Header />
       <main>
         <HeroSection />
@@ -26,7 +27,6 @@ function App() {
           subtitle="Os produtos favoritos dos nossos clientes"
           products={featuredProducts}
         />
-        <NeedsSection />
         <ProductsSection 
           id="ofertas"
           title="Ofertas da Semana"
@@ -36,10 +36,23 @@ function App() {
         <PharmacySection />
         <BenefitsSection />
         <TestimonialsSection />
-        <EducationalSection />
         <CTASection />
       </main>
       <Footer />
+    </>
+  );
+};
+
+function App() {
+  return (
+    <div className="App">
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/admin" element={<AdminLogin />} />
+          <Route path="/admin/dashboard" element={<AdminDashboard />} />
+        </Routes>
+      </BrowserRouter>
     </div>
   );
 }
